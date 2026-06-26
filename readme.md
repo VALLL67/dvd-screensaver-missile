@@ -4,7 +4,7 @@
 
 Bouncing DVD logo screen saver for Windows in Rust 🦀
 
-![dvdlogo](https://github.com/user-attachments/assets/0d8dead3-dbd4-497b-bcdc-4b5e91cf0d49)
+![dvdlogo](https://github.com/VALLL67/dvd-screensaver-missile/blob/main/example.gif)
 
 ## Installation
 
