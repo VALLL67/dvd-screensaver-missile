@@ -4,13 +4,13 @@
 
 Bouncing DVD logo screen saver for Windows in Rust 🦀
 
-![dvdlogo](https://github.com/VALLL67/dvd-screensaver-missile/blob/main/example.gif)
+![missiledemo](https://github.com/VALLL67/dvd-screensaver-missile/blob/main/example.gif)
 
 ## Installation
 
-1. Download the `dvd-screensaver.scr` file from the [latest release](https://github.com/valll67/dvd-screensaver-missile/releases/latest)
+1. Download the `dvd-screensaver-missile.scr` file from the [latest release](https://github.com/valll67/dvd-screensaver-missile/releases/latest)
 2. Right-click the file and select "Install"
-3. In the screen saver settings menu select "dvd-screensaver"
+3. In the screen saver settings menu select "dvd-screensaver-missile"
 
 You can also clone the repository and build the project for your platform with `cargo build --release`.
 
